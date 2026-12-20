@@ -1,0 +1,11 @@
+numpy==1.26.4
+pandas==2.3.2
+scipy==1.13.1
+scikit-learn==1.6.1
+threadpoolctl==3.6.0
+torch==2.0.0
+torch-geometric==2.6.1
+optuna==4.6.0
+matplotlib==3.9.4
+shapely==2.0.7
+pyproj==3.6.1
