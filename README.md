@@ -12,7 +12,7 @@ Please contact: 13775871578@163.com (Siyu Zhu) or xxh@jxust.edu.cn (Xiaoxing He)
 
 ## References
 ---
-Zhu, S., Kermarrec, G., He, X., Wang, S., Fernandes, R., Huang, Z., Montillet, J.P. and Zhou, Y., 2026. A graph attention framework with kinematic constraints for network-based GNSS time series prediction. (Under Peer-Review)
+**Zhu, S., Kermarrec, G., He, X., Wang, S., Fernandes, R., Huang, Z., Montillet, J.P. and Zhou, Y., 2026. A graph attention framework with kinematic constraints for network-based GNSS time series prediction. (Under Peer-Review)**
 
 ---
 
